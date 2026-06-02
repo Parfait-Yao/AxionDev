@@ -1,0 +1,6 @@
+﻿
+---STDERR---
+'"node"' n'est pas reconnu en tant que commande interne
+ou externe, un programme exâ€šcutable ou un fichier de commandes.
+
+RC:1
